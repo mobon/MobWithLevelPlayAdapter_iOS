@@ -6,7 +6,7 @@
 	<dict>
 		<key>Info.plist</key>
 		<data>
-		bOjg/3A4A1DRD6zEis4f7SrJNSk=
+		+Z6n9/ngbHlm+RetoLDZ8rXXZr8=
 		</data>
 		<key>IronSourceAdQualityPrivacyInfo.bundle/Info.plist</key>
 		<data>
@@ -26,7 +26,7 @@
 		</data>
 		<key>Modules/MobWithLevelPlayAdapter.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		fQCFNitxKyTrFrF/tuhVpW43spI=
+		+YSOLN3LwmdvE+vXcQVGkjlGSBs=
 		</data>
 		<key>Modules/MobWithLevelPlayAdapter.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -42,11 +42,11 @@
 		</data>
 		<key>Modules/MobWithLevelPlayAdapter.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		+YaX8kfWsCGIpQAlczyZFs6ZE3Y=
+		vlIYvpGz8xh2y9mq2Zg0Kr7jp88=
 		</data>
 		<key>Modules/MobWithLevelPlayAdapter.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		fQCFNitxKyTrFrF/tuhVpW43spI=
+		+YSOLN3LwmdvE+vXcQVGkjlGSBs=
 		</data>
 		<key>Modules/MobWithLevelPlayAdapter.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -62,7 +62,7 @@
 		</data>
 		<key>Modules/MobWithLevelPlayAdapter.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		HhHSiEfTLMUCvKXkYge4/E5V4MY=
+		cQtj2wA+0osXVV0dZn8XEhG6Ass=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -99,7 +99,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			VW7jOOn9YUt6IZPRGQ8iiVXKX7PxRTEF4e6jBTaZ65M=
+			fYh280dswfOWPdSXdDIxvg6ZxeH+Iw/gGRc9FSvrBxc=
 			</data>
 		</dict>
 		<key>Modules/MobWithLevelPlayAdapter.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -127,14 +127,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			aMlBA3iqbSGS72XNO/kE9H4Vvy2QkTAcEA1lPTH5uTI=
+			/TmtkkoRiPd1MFOFKoUIFrBJVCLna23jzgizs3z7qk0=
 			</data>
 		</dict>
 		<key>Modules/MobWithLevelPlayAdapter.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			VW7jOOn9YUt6IZPRGQ8iiVXKX7PxRTEF4e6jBTaZ65M=
+			fYh280dswfOWPdSXdDIxvg6ZxeH+Iw/gGRc9FSvrBxc=
 			</data>
 		</dict>
 		<key>Modules/MobWithLevelPlayAdapter.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -162,7 +162,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			58BBD5aYuxS6kvbZgP0zfzYWGgFjgsUdtItjIAttaJk=
+			0YcY+VVxe9man1OWaOfIwvg+0537nsDmdLQjOhBrbbM=
 			</data>
 		</dict>
 	</dict>
